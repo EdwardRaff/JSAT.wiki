@@ -1,5 +1,9 @@
 JSAT as numerous algorithms available, some of which overlap / are related / building blocks for others. I'll attempt to provide a somewhat ordered list of the algorithms available in JSAT. I'll also provide the main reference for each method, but please see the JavaDocs for more details. 
 
+Some of these algorithms are more practical than others, and many are implemented mostly for comparison purposes. This allows one to do a comparison against many standard algorithms in the literature within one framework very easily, and no implementation will have an unfair advantage over the others by simply being implemented in a different language. 
+
+Other algorithms just simply make good benchmarks. 
+
 
 # Predictive Algorithms 
 
@@ -14,6 +18,17 @@ JSAT as numerous algorithms available, some of which overlap / are related / bui
 |DCD| Classification, Regression | A linear SVM trained by DCD, without the shrinkage optimization | | 
 | Linear Batch | Classification, Regression | A generic loss based solver that uses batch optimization methods, supports L2 regularization | | 
 | Linear SGD | Classification, Regression | A generic loss based solver that uses stochastic online methods, supporting elastic net regularization | | 
+| NewGLMNET | Classification | An implementation of Elastic Net regularized Logistic Regression | Yuan, G., Ho, C.-H., & Lin, C. (2012). An improved GLMNET for L1-regularized logistic regression. Journal of Machine Learning Research, 13, 1999–2030. doi:10.1145/2020408.2020421 |
+| Adaptive Regularization of Weight Vectors (AROW) | Classification, Online Learning | | Crammer, K., Kulesza, A., & Dredze, M. (2013). Adaptive regularization of weight vectors. Machine Learning, 91(2), 155–187. doi:10.1007/s10994-013-5327-x |
+| ALMA2 | Classification, Online Learning | | Gentile, C. (2002). A New Approximate Maximal Margin Classification Algorithm. The Journal of Machine Learning Research, 2, 213–242. | 
+| ROMMA | Classification, Online Learning | | Li, Y., & Long, P. M. (2002). The Relaxed Online Maximum Margin Algorithm. Machine Learning, 46(1-3), 361–387. doi:10.1023/A:1012435301888 | 
+| Soft Confidence-Weighted (SCW), | Classification, Online Learning | | Crammer, K., Fern, M., & Pereira, O. (2008). Exact Convex Confidence-Weighted Learning. In Advances in Neural Information Processing Systems 22 (pp. 345–352). Retrieved from [here](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.169.3364) |
+| Passive Aggressive | Classification, Regression, Online Learning | | Crammer, K., Dekel, O., Keshet, J., Shalev-Shwartz, S., & Singer, Y. (2006). Online passive-aggressive algorithms. Journal of Machine Learning Research, 7, 551–585.  |
+| Support Passive Aggressive | Classification, Online Learning | This is a multi-class generalization of Passive Aggressive | Matsushima, S., Shimizu, N., Yoshida, K., Ninomiya, T., & Nakagawa, H. (2010). Exact Passive-Aggressive Algorithm for Multiclass Classification Using Support Class. SIAM International Conference on Data Mining - SDM (pp. 303–314). Retrieved from [here](https://www.siam.org/proceedings/datamining/2010/dm10_027_matsushimas.pdf) |
+| Pegasos | Classification, Online Learning | An online linear SVM | Shalev-Shwartz, S., Singer, Y., & Srebro, N. (2007). Pegasos : Primal Estimated sub-GrAdient SOlver for SVM. 24th international conference on Machine learning (pp. 807–814). New York, NY: ACM. doi:10.1145/1273496.1273598 |
+| Normal Herd (NHERD) | Classification, Online Learning | Its related to AROW and Passive Aggressive | Crammer, K., & Lee, D. D. (2010). Learning via Gaussian Herding. Pre-proceeding of NIPS (pp. 451–459). Retrieved from [here](http://webee.technion.ac.il/Sites/People/koby/publications/gaussian_mob_nips10.pdf) | 
+| Sparse Truncated Gradient Descent (STGD) | Classification, Regression, Online Learning | An online algorithm for L1 regularized models  | Langford, J., Li, L., & Zhang, T. (2009). Sparse online learning via truncated gradient. The Journal of Machine Learning Research, 10, 777–801. |
+| RidgeRegression | Regression | A simple batch implementation of Ridge Regression | | 
 
 
 ### Kernel Based
