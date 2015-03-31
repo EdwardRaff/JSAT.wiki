@@ -4,6 +4,32 @@ Some of these algorithms are more practical than others, and many are implemente
 
 Other algorithms just simply make good benchmarks. 
 
+# Data Transforms 
+| Algorithm  | Relation / INFO | References |
+| :------------ | :-----| :----- |
+|AutoDeskew | Attempts to remove any skew-ness from each column independently | | 
+| Linear Transform | A simple linear rescaling of the features to a specific range | |
+| ZeroMeanTransform | A simple transform that removes the mean from all elements | |
+| PNormNormalization | re-scales the numeric features in data points by their p-norm | |
+| PolynomialTransform  | generates new numeric features for polynomial interaction terms | | 
+| MutualInfoFS | Feature selection using mutual information | |
+| Nominal To Numeric | Converts nominal features to numeric ones using a one-hot encoding | |
+| NumericalToHistogram | Converts numeric features to nomninal ones using a simple histogram | |
+| Bidirectional Search (BDS) | a greedy method of feature selection for prediction | | 
+| plus-L minus-R Selection (LRS) | a greedy method of feature selection for prediction | |
+| Sequential Backward Selection (SBS)  | a greedy method of feature selection for prediction | |
+| Sequential Forward Selection (SFS)   | a greedy method of feature selection for prediction | |
+| Principle Component Analysis (PCA) | A common dimensionality reduction technique | |
+| FastICA | | Hyvärinen, a., & Oja, E. (2000). Independent component analysis: algorithms and applications. Neural Networks, 13(4-5), 411–430. doi:10.1016/S0893-6080(00)00026-5 |
+| Johnson-Lindenstrauss (JL) | A dimensionality reduction technique | Achlioptas, D. (2003). Database-friendly random projections: Johnson-Lindenstrauss with binary coins. Journal of Computer and System Sciences, 66(4), 671–687. doi:10.1016/S0022-0000(03)00025-4 |
+| WhitenedPCA | An extension of PCA that performs whitening, which decorelates all columns | | 
+| WhitenedZCA | An extension of Whitened PCA that roates the feature space after whitening | |
+| Kernel PCA | A kernelized version of PCA| Schölkopf, B., Smola, A., & Müller, K.-R. (1998). Nonlinear Component Analysis as a Kernel Eigenvalue Problem. Neural Computation, 10(5), 1299–1319. doi:10.1162/089976698300017467 |
+| Nystrom | A generic method of creating an approximate feature space for any kernel | Williams, C., & Seeger, M. (2001). Using the Nyström Method to Speed Up Kernel Machines. Advances in Neural Information Processing Systems 13 (pp. 682–688). MIT Press. Retrieved from [here](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.18.7519)  |
+| RFF RBF | Random Kitche Sinks for the RBF Kernel | Rahimi, A., & Recht, B. (2007). Random Features for Large-Scale Kernel Machines. Neural Information Processing Systems. |
+| ReliefF | A method of determining feature importance and selection for numeric features | Kononenko, I., Simec, E., & Robnik-Sikonja, M. (1997). Overcoming the myopia of inductive learning algorithms with RELIEFF. Applied Intelligence, 7, 39–55. |
+
+
 
 # Predictive Algorithms 
 
@@ -59,4 +85,41 @@ Bounded Online Gradient Descent (BOGD) | Classification, Online Learning | |Zhao
 | Extra Tree | Classification, Regression | This algorithm is an extremely randomized tree builder | Geurts, P., Ernst, D., & Wehenkel, L. (2006). Extremely randomized trees . Machine learning, 63(1), 3–42. doi:10.1007/s10994-006-6226-1 | 
 | Extra Random Trees (ERTrees) | Classification, Regression | A collection of Extra Trees | |
 
+### Nearest Neighbor / Vector Quantization based 
 
+| Algorithm  | Purpose  | Relation / INFO | References |
+| :------------ |:---------------:| :-----| :----- |
+| Nearest Neighbor | Classification, Regression | | |
+| Discriminant Adaptive Nearest Neighbor. DANN | Classification, Regression | An extension of Nearest Neighbor that uses a region adaptive distance metric | Hastie, T., & Tibshirani, R. (1996). Discriminant adaptive nearest neighbor classification. IEEE Transactions on Pattern Analysis and Machine Intelligence, 18(6), 607–616. doi:10.1109/34.506411  | 
+| Learning Vector Quantization (LVQ) | Classification | | |
+| LVQ with Locally Learned Classifier (LVQ-LLC)  | Classification | This is an origianl extension of LVQ | |
+| Self Organizing Map (SOM) | Classification, Clustering | | |
+| Locally Weighted Learner (LWL) | Classification, Regression | This algorithm builds a local model for every query, and uses that local model to make predictions | Atkeson, C., Moore, A., & Schaal, S. (1997). Locally Weighted Learning. Artificial intelligence review, 11–73  |
+
+
+## Meta Algorithms 
+
+### Boosting Based
+
+| Algorithm  | Purpose  | Relation / INFO | References |
+| :------------ |:---------------:| :-----| :----- |
+| AdaBoostM1 | Classification | The original boosting algorithm | |
+| AdaBoostM1PL | Classification | A parallel extension of AdaBoost | Scalable and Parallel Boosting with MapReduce, Indranil Palit and Chandan K. Reddy, IEEE Transactions on Knowledge and Data Engineering | 
+| SAMME | Classification | An extension of AdaBoostM1 that works better on multi-class problems | Multi-class AdaBoost by Ji Zhu, Saharon Rosset, Hui Zou, & Trevor Hasstie | 
+| Logit Boost | Classification | A boosting algorithm for classification that uses regressors as the weak learners | Special Invited Paper Additive Logistic Regression: A Statistical View of Boosting, By Jerome Friedman, Trevor Hastie and Robert Tibshirani. The Annals of Statistics 2000, Vol. 28, No. 2, 337–407 |
+| LogitBoostPL | Classification | A parallel extension of Logit Boost | Scalable and Parallel Boosting with MapReduce, Indranil Palit and Chandan K. Reddy, IEEE Transactions on Knowledge and Data Engineering | 
+| Modest AdaBoost | Classification | An extension of AdaBoost that reduces overfitting | Vezhnevets, A., & Vezhnevets, V. (2005). “Modest AdaBoost” – Teaching AdaBoost to Generalize Better. GraphiCon. Novosibirsk Akademgorodok, Russia. Retrieved from [here](http://www.inf.ethz.ch/personal/vezhneva/Pubs/ModestAdaBoost.pdf) |
+| EmphasisBoost | Classification | A generalization of AdaBoos, with RealAdaBoost as a special case | Gómez-Verdejo, V., Ortega-Moral, M., Arenas-García, J., & Figueiras-Vidal, A. R. (2006). Boosting by weighting critical and erroneous samples. Neurocomputing, 69(7-9), 679–685. doi:10.1016/j.neucom.2005.12.011 | 
+
+### Other 
+
+| Algorithm  | Purpose  | Relation / INFO | References |
+| :------------ |:---------------:| :-----| :----- |
+| Bagging | Classification, Regression | An ensembling technique for reducing variance | Breiman, L. (1996). Bagging predictors. Machine Learning, 24(2), 123–140. doi:10.1007/BF00058655 |
+| Wagging | Classification, Regression | An ensembling technique for models that support weighted data instances | Bauer, E., & Kohavi, R. (1999). An empirical comparison of voting classification algorithms: Bagging, boosting, and variants. Machine learning, 38(1998), 1–38.
+| Arc-X4 | Classification | A simple ensemble technique for models that support weighted data instances  | Breiman, L. (1998). Arcing Classifiers. The Annals of Statistics, 26(3), 801–824. |
+| Stacking | Classification, Regression | | Wolpert, D. H. (1992). Stacked generalization. Neural Networks, 5, 241–259. |
+| UpdatableStacking | Classification, Regression, OnlineLearning | A generalization of Stacking for online models | Wolpert, D. H. (1992). Stacked generalization. Neural Networks, 5, 241–259. |
+| OneVsAll| Classification |  Extends binary classifiers to multi-class ones | | 
+| OneVsOne| Classification |  Extends binary classifiers to multi-class ones | | 
+| Decision Directed Acyclic Graph (DDAG)  | Classification |  Extends binary classifiers to multi-class ones, and is related to OneVsOne | Platt, J. C., Cristianini, N., & Shawe-Taylor, J. (2000). Large margin DAGs for multiclass classification. In Advances in Neural Information Processing Systems (pp. 547–553). MIT Press. Retrieved from http://www.weizmann.ac.il/mathusers/bagon/CVspring07/files/DAGSVM.pdf | 
