@@ -1,4 +1,4 @@
-# JSAT vs LIBSVM
+## JSAT vs LIBSVM
 
 [LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvm/) is the canonical SVM library, and has many ports to almost every language. Both JSAT and LIBSVM have an SMO based algorithm for obtaining the exact SVM solution, however LIBSVM's will be faster since it uses 32bit floats instead of 64bit doubles, and the more advanced working set algorithms in LIBSVM have not been implemented in JSAT. 
 
@@ -10,7 +10,7 @@ LIBSVM has more SVM types than JSAT (nu and one-class) as well as a direct multi
 
 Unlike LIBSVM, JSAT supports many non-exact approximation algorithms for SVMs. These can be just as or nearly as accurate as the exact SVM while being orders of magnitude faster. They are especially good for doing a parameter search - and [can save weeks of time](http://www.edwardraff.com/kernel_not_dead_yet.pdf) compared to using LIBSVM for the gridsearch. 
 
-# JSAT vs LIBLINEAR
+## JSAT vs LIBLINEAR
 
 [LIBLINEAR](https://www.csie.ntu.edu.tw/~cjlin/liblinear/) implements many efficent exact algorithms for linear problems. JSAT implements many of the same algorithms used in LIBLINEAR, such as DCDs (SVM classification / regression), LogisticRegresionDCDs (L2 regularized Logistic Regression) and NewGLMNET (Elastic Net regularized Logistic Regression). The NewGLMNET in JSAT has been extended to support Elastic Net regularization, where the implementation in LIBLINEAR only performs L1 regularization (a special case of Elastic Net). 
 
