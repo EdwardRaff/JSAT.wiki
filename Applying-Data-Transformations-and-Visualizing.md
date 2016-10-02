@@ -3,20 +3,24 @@ In the [previous example](https://github.com/EdwardRaff/JSAT/wiki/Model-testing-
 
 In this example, we use a data transform the visualize our data set. While visualizations are not always useful, they can give us an intuitive understanding about the data, especially if you understand what the visualization means in the context of the method used to reduce the dimensionality. This example uses a method known as [Principal Component Analysis](http://en.wikipedia.org/wiki/Principal_component_analysis).
 
+The GUI code has been removed from JSAT. A small separate project has new GUI code related to JSAT that we will use for this example. To use it, add [this repo and dependency](https://jitpack.io/#EdwardRaff/JSATFX/a6358274d8) to your maven pom file. 
+
 #Code
 
 ```java
+import com.edwardraff.jsatfx.Plot;
 import java.io.File;
+import javafx.application.Platform;
+import javafx.embed.swing.JFXPanel;
+import javafx.scene.Scene;
+import javafx.scene.chart.ScatterChart;
 import javax.swing.JFrame;
 import jsat.ARFFLoader;
 import jsat.DataSet;
 import jsat.classifiers.ClassificationDataSet;
-import jsat.classifiers.Classifier;
-import jsat.classifiers.bayesian.NaiveBayes;
 import jsat.datatransform.DataTransform;
 import jsat.datatransform.PCA;
 import jsat.datatransform.ZeroMeanTransform;
-import jsat.graphing.CategoryPlot;
 
 /**
  * For a number of reasons, it may be beneficial to apply some sort of transformation to a data set. 
@@ -47,24 +51,31 @@ public class DataTransformsExample
         
         //PCA is a transform that attempts to reduce the dimensionality while maintaining all the variance in the data. 
         //PCA also allows us to specify the exact number of dimensions we would like 
-        DataTransform pca = new PCA(cDataSet, 2);
+        DataTransform pca = new PCA(cDataSet, 2, 1e-9);
         
         //We can now apply the transformations to our data set
         cDataSet.applyTransform(pca);
         
         //We can now visualize our 2 dimensional data set!
-        CategoryPlot plot = new CategoryPlot(cDataSet);
         
+        //First create the GUI
         JFrame jFrame = new JFrame("2D Visualization");
-        jFrame.add(plot);
+        JFXPanel panel = new JFXPanel();
+        jFrame.add(panel);
         jFrame.setSize(400, 400);
         jFrame.setVisible(true);
         jFrame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         
-
+        Platform.runLater(() -> 
+        {
+            //this will create the plot that does the visualization
+            ScatterChart<Number, Number> plot = Plot.scatterC(cDataSet);
+            Scene scene = new Scene(plot);
+            panel.setScene(scene);
+        });
     }
-
 }
+
 ```
 
 #Review
