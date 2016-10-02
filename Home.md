@@ -14,6 +14,7 @@ First are a set of simple examples to get started with JSAT
 * [[Applying Data Transformations and Visualizing | Applying-Data-Transformations-and-Visualizing ]]
 * [[ Generating a data set with Guassians | Generating-a-data-set-with-Guassians ]]
 
-Here is a more complicated example for loading a text data set as feature vectors and uses Spam classification to do the example. 
+Some more complicated examples working with text datasets. 
 
-[[How to load a text data set | Loading-text-data-and-Spam-Classification ]]
+* [[How to load a text data set for spam classification | Loading-text-data-and-Spam-Classification ]]
+* [[A basic example of topic modeling | Basic-Topic-Modeling-with-LDA ]]
