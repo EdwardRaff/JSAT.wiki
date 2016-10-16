@@ -11,6 +11,7 @@ First are a set of simple examples to get started with JSAT
 * [[How to load a data set |How-to-load-a-data-set]]
 * [[Training and using a classifier | Training-and-using-a-classifier ]]
 * [[Model testing with Cross Validation | Model-testing-with-Cross-Validation]]
+  * [[Automatic Parameter Tuning | Automatic-Parameter-Tuning]]
 * [[Applying Data Transformations and Visualizing | Applying-Data-Transformations-and-Visualizing ]]
 * [[ Generating a data set with Guassians | Generating-a-data-set-with-Guassians ]]
 
