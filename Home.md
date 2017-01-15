@@ -1,6 +1,6 @@
 # Welcome to the JSAT wiki!
 
-Welcome to the wiki! Feel free to help contribute any new examples or useful information. 
+Welcome to the wiki! Feel free to help contribute any new examples or useful information. Be sure to check the [[FAQ | FAQ ]] if you have any questions. 
 
 Currently, JSAT has one of the largest collections of algorithms in any library (that I'm aware of). See more info about the algorithms available [[here|Algorithms]]. 
 
