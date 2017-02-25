@@ -21,7 +21,7 @@ No, I will not be changing the license of JSAT away from GPL. I have spent many 
 
 ## I want to contribute code/fixes to JSAT, how can I do that? 
 
-You can always ask about things that are on my TODO list, or ask if ideas you have would work. Or if you have small typo / bug fixes feel free to just open a pull request. If you are doing a small change, copyright does not generally apply. If you are going to contribute some more significant code, I follow a policy similar to the GNU projects. I ask that you either contribute under the Public Domain or ask me about signing a ownership and licensing agreement. I'll end up with ownership of the code, you will have licens to the code you contributed to do with as you please. This makes my life much easier. 
+You can always ask about things that are on my TODO list, or ask if ideas you have would work. Or if you have small typo / bug fixes feel free to just open a pull request. If you are doing a small change, copyright does not generally apply. If you are going to contribute some more significant code, I follow a policy similar to the GNU projects. I ask that you either contribute under the Public Domain or ask me about signing a ownership and licensing agreement. I'll end up with ownership of the code, you will have license to the code you contributed to do with as you please. This makes my life much easier. 
 
 
 ## What algorithms are in JSAT that might not be in other packages? 
