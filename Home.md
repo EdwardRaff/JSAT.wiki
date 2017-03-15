@@ -6,7 +6,7 @@ Currently, JSAT has one of the largest collections of algorithms in any library 
 
 # Examples
 
-First are a set of simple examples to get started with JSAT. If your feeling particularly lazy, or you are very new to Java/maven projects, you can get detailed instructions [here](https://github.com/EdwardRaff/JSAT-Examples). 
+First are a set of simple examples to get started with JSAT. If you are feeling particularly lazy, or you are very new to Java/maven projects, you can get detailed instructions [here](https://github.com/EdwardRaff/JSAT-Examples). 
 
 * [[How to load a data set |How-to-load-a-data-set]]
 * [[Training and using a classifier | Training-and-using-a-classifier ]]
