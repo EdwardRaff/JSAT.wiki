@@ -14,6 +14,7 @@ First are a set of simple examples to get started with JSAT. If you are feeling 
   * [[Automatic Parameter Tuning | Automatic-Parameter-Tuning]]
 * [[Applying Data Transformations and Visualizing | Applying-Data-Transformations-and-Visualizing ]]
 * [[ Generating a data set with Guassians | Generating-a-data-set-with-Guassians ]]
+* [[ Clustering with K-Means, how might we find K? | K-Means-and-Finding-"K" ]]
 
 Some more complicated examples working with text datasets. 
 
