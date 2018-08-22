@@ -1,8 +1,8 @@
-#Introduction
+# Introduction
 
 In many applications, the data set that is being used is not intrinsically represented by feature vectors. On such instance is when dealing with text problems. One of the classic examples of this is spam classification. A user receives an email, and we want to automatically move it to a spam folder if it is not desirable. This example will show how to quickly build such a classifier in order to show how to load text data into JSAT.
 
-#Preliminaries
+# Preliminaries
 
 The data for this problem is a large data sets, the 2005 Trec Spam corpus. It can be downloaded [here](http://plg.uwaterloo.ca/cgi-bin/cgiwrap/gvcormac/foo). This data set is large, and contains 92,189 emails and is over 800 MB on disk. For this reason, make sure to increase the memory allocated to your JVM instance to 2-6 gigabytes depending on how the data set will be loaded, and what model you plan to use.
 
@@ -18,9 +18,9 @@ The other needed value is a WordWeighting object (jsat.text.wordweighting.WordWe
 
 More about tokenization and word weighting will be talked about in another example in the future.
 
-#Loading the 2005 Trec Spam Corpus
+# Loading the 2005 Trec Spam Corpus
 
-##Trec Format
+## Trec Format
 
 The Trec data set contains an independent file for each and every email. This makes the data set slow to load into memory, as much of the cost of loading a document is opening the file in the first place. This has to be taken into account when we load the data.
 
@@ -137,13 +137,13 @@ The other method is initialLoad, which is where all the real work is done. The g
 
 Some of the work in the code is there for performance reasons. Since the email files are mostly all very small, a separate buffer is manually created instead of using a BufferedReader object. This is to avoid additional unneeded stress on the garbage collector, as each BufferedReader would have created its own buffer for a small file (this avoids over 700 MB of garbage being created).
 
-#Using the data loader
+# Using the data loader
 
 Now that we have a loader for the data set, we can use the following code to load in the data set, learn a classifier using cross validation, and test it on the data.
 
 It uses a simple Tokenizer and Word Weighting scheme already provided by JSAT.
 
-##CODE
+## CODE
 
 ```java
 import java.io.File;
@@ -187,7 +187,7 @@ public class SpamTrec2005Example
 }
 ```
 
-#Results
+# Results
 
 Loading the data set will take most of the time, between 1 - 10 minutes depending on whether you have a solid state or mechanical hard drive. Once loaded, it will perform cross validation with a Naive Bayes classifier. This results in an error rate of around 3%. There are other classifiers in JSAT that can get an even better error rate.
 
